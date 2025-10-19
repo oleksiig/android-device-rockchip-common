@@ -1,5 +1,5 @@
 /*
- * Copyright 2019 The Android Open Source Project
+ * Copyright 2025 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -19,12 +19,12 @@
 
 #include <binder/ProcessState.h>
 #include <hidl/HidlTransportSupport.h>
-#include <android/hardware/power/1.0/IPower.h>
+#include <android/hardware/power/1.2/IPower.h>
 
 #include "Power.h"
 
 using namespace android::hardware;
-using namespace android::hardware::power::V1_0;
+using namespace android::hardware::power::V1_2;
 
 int main(void)
 {

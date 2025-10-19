@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2019 The Android Open Source Project
+ * Copyright (C) 2025 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -15,10 +15,10 @@
  */
 
 cc_binary {
-    name: "android.hardware.power@1.0-service.rockchip",
+    name: "android.hardware.power@1.2-service.rockchip",
 
-    init_rc: ["android.hardware.power@1.0-service.rockchip.rc"],
-    vintf_fragments: ["android.hardware.power@1.0.xml"],
+    init_rc: ["android.hardware.power@1.2-service.rockchip.rc"],
+    vintf_fragments: ["android.hardware.power@1.2.xml"],
 
     relative_install_path: "hw",
     proprietary: true,
@@ -34,6 +34,6 @@ cc_binary {
         "libutils",
         "libbase",
         "liblog",
-        "android.hardware.power@1.0",
+        "android.hardware.power@1.2",
     ],
 }
