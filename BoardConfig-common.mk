@@ -37,8 +37,6 @@ TARGET_NO_BOOTLOADER := true
 TARGET_NO_KERNEL := false
 TARGET_NO_RECOVERY := true
 
-TARGET_USES_64_BIT_BINDER := true
-
 TARGET_ENABLE_MEDIADRM_64 := true
 TARGET_USES_HWC2 := true
 TARGET_USE_PAN_DISPLAY := true
@@ -84,3 +82,6 @@ DEVICE_PACKAGE_OVERLAYS += device/rockchip/$(TARGET_DEVICE)/overlay
 # Vendor Interface Manifest
 DEVICE_MANIFEST_FILE := device/rockchip/$(TARGET_DEVICE)/manifest.xml
 DEVICE_MATRIX_FILE := device/rockchip/$(TARGET_DEVICE)/compatibility_matrix.xml
+
+# To bypass missing required dependencies
+BUILD_BROKEN_MISSING_REQUIRED_MODULES := true
